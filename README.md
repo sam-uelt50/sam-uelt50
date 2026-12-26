@@ -1,6 +1,10 @@
+<div align="center">
+  <img src="./samuel-tesema-github-banner.png"
+       width="100%"
+       alt="Samuel Tesema - AI Automation Engineer" />
+</div>
 
-
-# 👋 Hi, I'm Samuel Tesema
+#  I'm Samuel Tesema
 
 ### AI Automation Engineer | Full-Stack Developer | AI Solutions Builder
 
